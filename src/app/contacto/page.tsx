@@ -25,8 +25,7 @@ export default function ContactoPage() {
           <div className="contact-card">
             <h2>Mensaje final</h2>
             <p>
-              Tomás e Ignacio presentan un portfolio simple, prolijo y bien organizado, con una base realista para
-              seguir agregando proyectos o secciones en el futuro.
+              Tomás e Ignacio integrantes del grupo NEXT.js de la materia de Desarrollo Web. Esperamos que el proyecto cumpla con sus expectativas y estamos abiertos a cualquier comentario o sugerencia que pueda tener.
             </p>
           </div>
         </div>

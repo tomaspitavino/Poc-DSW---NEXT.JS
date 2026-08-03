@@ -10,7 +10,7 @@ export const navigation = [
 export const team = [
   {
     name: "Tomás",
-    role: "Frontend y diseño visual",
+    role: "Frontend - QA - UI/UX",
     bio: "Se encarga de la interfaz, la accesibilidad y la experiencia de usuario para que el portfolio se vea claro y profesional.",
   },
   {
@@ -34,7 +34,7 @@ export const projects = [
     stack: ["App Router", "Server Components", "React"],
   },
   {
-    name: "Portfolio Personal",
+    name: "Portfolio Personal/Profesional",
     description:
       "Landing con identidad visual propia, tarjetas de proyectos y contacto directo para mostrar habilidades.",
     stack: ["Next.js", "Responsive UI", "Metadata"],
@@ -88,7 +88,8 @@ export const skills = [
 ];
 
 export const contactLinks = [
-  { label: "Correo", value: "equipo.portfolio@example.com" },
-  { label: "GitHub", value: "github.com/tomas-ignacio" },
-  { label: "LinkedIn", value: "linkedin.com/in/tomas-ignacio" },
+  { label: "Correo", value: "DSWUTN2026@example.com" },
+  { label: "GitHub", value: "github.com/tomaspitavino/Poc-DSW---NEXT.JS" },
+  { label: "LinkedIn", value: "linkedin.com/in/tomaspitavino" },
+  { label: "LinkedIn", value: "linkedin.com/in/ignacioruiz" },
 ];

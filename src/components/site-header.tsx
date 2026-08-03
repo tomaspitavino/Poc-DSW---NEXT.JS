@@ -12,10 +12,10 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="shell header-inner">
         <Link className="brand" href="/">
-          <span className="brand-mark">TI</span>
+          <span className="brand-mark">N</span>
           <span>
-            Tomás &amp; Ignacio
-            <small>Portfolio Next.js</small>
+            Poc - Desarrollo de Software - UTN - 2026
+            <small> Next.js</small>
           </span>
         </Link>
 

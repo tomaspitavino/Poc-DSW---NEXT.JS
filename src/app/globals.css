@@ -101,7 +101,10 @@ img {
   height: 42px;
   border-radius: 14px;
   background: linear-gradient(135deg, rgba(125, 211, 252, 0.95), rgba(79, 70, 229, 0.85));
-  color: #08111f;
+  color: #ffffff;
+  font-family: var(--font-body), sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
   box-shadow: 0 14px 30px rgba(79, 70, 229, 0.35);
 }
 
