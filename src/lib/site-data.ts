@@ -34,7 +34,7 @@ export const projects = [
     stack: ["App Router", "Server Components", "React"],
   },
   {
-    name: "Portfolio Personal/Profesional",
+    name: "Portfolio Personal",
     description:
       "Landing con identidad visual propia, tarjetas de proyectos y contacto directo para mostrar habilidades.",
     stack: ["Next.js", "Responsive UI", "Metadata"],
