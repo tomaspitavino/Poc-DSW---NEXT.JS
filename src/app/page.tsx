@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { nextFeatures, projects, team } from "@/lib/site-data";
+import RenderingDemo from "@/components/rendering-demo/rendering-demo";
 
 export default function HomePage() {
   return (
@@ -41,7 +42,6 @@ export default function HomePage() {
               <span>sitio unificado</span>
             </article>
           </div>
-
           <div className="feature-note">
             <p>Lo mejor de Next.js para este trabajo</p>
             <ul>
@@ -52,7 +52,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
+        <div>
+        <RenderingDemo />
+      </div>
       <section className="section card">
         <div className="section-heading">
           <span className="eyebrow">Equipo</span>
